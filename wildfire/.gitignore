@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.streamlit/secrets.toml
+*.log
+
+# Generated data and trained artifacts are created in later phases.
+data/raw/**
+data/processed/**
+data/reports/**
+data/*.db
+models/**
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/reports/.gitkeep
+!models/.gitkeep
+!logs/.gitkeep

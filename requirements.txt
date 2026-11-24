@@ -1,0 +1,31 @@
+# Union of the dependencies verified for both subprojects on Python 3.12.
+# Streamlit is unified at 1.66.0 (the version the traffic app was verified on);
+# the wildfire pages use only APIs available in that release.
+
+# Shared runtime
+numpy==2.5.4
+pandas==2.2.2
+python-dotenv==1.2.1
+python-dateutil>=2.9
+
+# Streamlit UI
+streamlit==1.66.0
+plotly==7.1.0
+
+# Traffic (METR-LA LSTM + India next-day MLP)
+torch==2.14.1
+pyarrow==26.0.0
+requests==2.32.5
+
+# Wildfire (severity classifier + reports)
+scikit-learn==1.7.2
+xgboost>=2.1,<4.0
+joblib>=1.4,<2.0
+
+# Persistence (traffic PostgreSQL, wildfire SQLite/PostgreSQL)
+SQLAlchemy==2.1.6
+psycopg[binary]==3.3.6
+psycopg2-binary==2.9.11
+
+# Testing
+pytest==9.0.3
